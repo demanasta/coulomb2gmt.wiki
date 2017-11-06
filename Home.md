@@ -18,4 +18,7 @@
 
 * Adjust paper size to map and convert in different output formats (.jpg, .png, .eps, .pdf).
 
-### [Informations](https://github.com/demanasta/coulomb2gmt/wiki/Info)
+## [Informations](https://github.com/demanasta/coulomb2gmt/wiki/Info)
+
+## [Input files](https://github.com/demanasta/coulomb2gmt/wiki/Input-files)
+
