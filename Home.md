@@ -1,3 +1,5 @@
+## project: `coulomb2gmt`
+
 * Αuto-configure map lat-long from input files (.inp)
 
 * Plot Stress changes (Coulomb, Normal, Shear)
