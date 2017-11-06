@@ -17,3 +17,5 @@
 * Add GMT timestamp logo and custom logo of your organization.
 
 * Adjust paper size to map and convert in different output formats (.jpg, .png, .eps, .pdf).
+
+### [Informations](https://github.com/demanasta/coulomb2gmt/wiki/Info)
