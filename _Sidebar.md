@@ -1,5 +1,0 @@
-* te
-
-* teeet
-
-* wesf
