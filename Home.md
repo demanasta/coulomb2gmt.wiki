@@ -24,3 +24,14 @@
 
 ## [Input files](https://github.com/demanasta/coulomb2gmt/wiki/Input-files)
 
+## [Default Parameters](https://github.com/demanasta/coulomb2gmt/wiki/Default-parameters)
+
+## [General Options](https://github.com/demanasta/coulomb2gmt/wiki/General-Options)
+
+## [Plot Output files](https://github.com/demanasta/coulomb2gmt/wiki/Plot-output-files)
+
+## [Move and rename Coulomb output files](https://github.com/demanasta/coulomb2gmt/wiki/Move-and-rename-coulomb-output-files)
+
+## [Contributing](https://github.com/demanasta/coulomb2gmt/wiki/Contributing)
+
+## [References](https://github.com/demanasta/coulomb2gmt/wiki/References)
